@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "shop",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-12",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/health"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "metro-shop-db",
+      "database_id": "ad2d164f-b036-429e-93e1-368a4ac1dd48"
+    }
+  ],
+  "vars": {
+    "SHOP_NAME": "METRO SHOP",
+    "SHOP_TAGLINE": "Маркет игровых предложений",
+    "SELLER_TELEGRAM": ""
+  }
+}
